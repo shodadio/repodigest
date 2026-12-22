@@ -1,0 +1,10 @@
+{
+  "name": "repodigest",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A zero-backend daily briefing for GitHub repos and YouTube roundups.",
+  "scripts": {
+    "start": "node server.js",
+    "digest": "node scripts/generate-digest.mjs"
+  }
+}
